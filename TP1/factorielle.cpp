@@ -1,4 +1,4 @@
-#include <iostream>
+#include <stdio.h>
 
 // Calcul de n! en itératif avec une boucle for
 unsigned long long factorielle_for(int n) {
@@ -30,12 +30,12 @@ unsigned long long factorielle_rec(int n) {
 
 int main() {
     int n;
-    std::cout << "Entrez un entier n: ";
-    std::cin >> n;
+    printf("Entrez un entier n: ");
+    scanf("%d", &n);
 
-    std::cout << "Factorielle (for): " << factorielle_for(n) << std::endl;
-    std::cout << "Factorielle (while): " << factorielle_while(n) << std::endl;
-    std::cout << "Factorielle (recursif): " << factorielle_rec(n) << std::endl;
+    printf("Factorielle (for): %llu\n", factorielle_for(n));
+    printf("Factorielle (while): %llu\n", factorielle_while(n));
+    printf("Factorielle (recursif): %llu\n", factorielle_rec(n));
 
     return 0;
 }

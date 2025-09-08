@@ -1,4 +1,4 @@
-#include <iostream>
+#include <stdio.h>
 
 char minuscule(char c) {
     if (c >= 'A' && c <= 'Z') {
@@ -9,10 +9,10 @@ char minuscule(char c) {
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {
-        std::cerr << "Usage: " << argv[0] << " <caractere>" << std::endl;
+        fprintf(stderr, "Usage: %s <caractere>\n", argv[0]);
         return 1;
     }
     char c = argv[1][0];
-    std::cout << minuscule(c) << std::endl;
+    printf("%c\n", minuscule(c));
     return 0;
 }
