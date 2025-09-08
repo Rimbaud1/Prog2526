@@ -1,1 +1,5 @@
 add_executable(programme1 programme1.cpp)
+add_executable(racines racines.cpp)
+add_executable(minuscule minuscule.cpp)
+add_executable(factorielle factorielle.cpp)
+add_executable(pendu pendu.cpp)
