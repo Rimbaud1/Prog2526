@@ -1,0 +1,1 @@
+add_executable(programme1 programme1.cpp)
