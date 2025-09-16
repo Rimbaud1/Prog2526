@@ -1,0 +1,5 @@
+Bonjour le monde.
+Ceci est un simple fichier texte.
+Il contient plusieurs lignes, mots et lettres.
+
+123 chiffres aussi.

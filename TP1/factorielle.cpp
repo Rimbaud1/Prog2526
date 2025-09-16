@@ -19,7 +19,6 @@ unsigned long long factorielle_while(int n) {
     }
     return resultat;
 }
-
 // Calcul de n! en récursif
 unsigned long long factorielle_rec(int n) {
     if (n <= 1)

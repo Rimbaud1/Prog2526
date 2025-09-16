@@ -1,0 +1,7 @@
+add_executable(exercice1 exercice1.cpp)
+add_executable(exercice1b exercice1b.cpp)
+add_executable(exercice2a exercice2a.cpp)
+add_executable(exercice2b exercice2b.cpp)
+add_executable(exercice3 exercice3.cpp)
+add_executable(exercice4 exercice4.cpp Point3D.cpp)
+add_executable(exercice5 exercice5.cpp Trajectory.cpp Point3D.cpp)
